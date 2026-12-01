@@ -103,6 +103,13 @@ az functionapp cors show -g MyCV -n mycv-api
 az functionapp cors add  -g MyCV -n mycv-api --allowed-origins https://example.com
 ```
 
+## Analytics
+
+Visitor counts use **Cloudflare Web Analytics** (cookieless, so no consent banner is needed). The beacon script is at the
+end of `ui/MyCv.UI.Wasm/wwwroot/index.html`, and its origins (`static.cloudflareinsights.com` for the script,
+`cloudflareinsights.com` for the reports) are allowed in the CSP of `staticwebapp.config.json`.
+The token is public by design (it only identifies the site). The dashboard is in the Cloudflare account → Web Analytics.
+
 ## Domain
 
 The domain `valerian-verona.fr` is owned by [OVH Cloud](https://manager.eu.ovhcloud.com/#/hub/).

@@ -111,7 +111,7 @@ source of truth; to allow a new site, add it there. `ALLOWED_ORIGINS` (code-leve
 - `TailorFunction.MaxInputLength` and the UI's `TailorService.MaxInputLength` must stay equal.
 - Tailor tests share the process-wide `GEMINI_API_KEY` / `GEMINI_MODEL` env vars → keep `[DoNotParallelize]` on `GeminiClientTest`.
 - `wwwroot/staticwebapp.config.json` holds SPA fallback + security headers. The CSP is still **Report-Only**:
-  if you add an external script/style/font/API origin, add it there too.
+  if you add an external script/style/font/API origin, add it there too (Cloudflare Web Analytics is already listed).
 
 ## Docs
 
